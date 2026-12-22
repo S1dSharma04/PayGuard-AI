@@ -1,0 +1,23 @@
+# Build output
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Secrets: only .env.example is committed
+.env
+*.env
+!.env.example
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log
